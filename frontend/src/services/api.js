@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create base axios instance
 const api = axios.create({
-    baseURL: import.meta.env.VITE_API_URL || 'http://localhost:3000/api',
+    baseURL: '/api',
     withCredentials: true, // Important for sessions
 });
 
