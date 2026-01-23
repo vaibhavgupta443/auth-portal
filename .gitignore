@@ -1,0 +1,19 @@
+# Personal artifacts and documentation
+*.gemini/
+brain/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files with secrets
+**/.env
+!**/.env.example
